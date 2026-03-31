@@ -1,0 +1,9 @@
+{
+  "name": "fastapi-python-boilerplate",
+  "version": "1.0.0",
+  "description": "FastAPI + Vercel with Speed Insights",
+  "private": true,
+  "dependencies": {
+    "@vercel/speed-insights": "^1.1.0"
+  }
+}
